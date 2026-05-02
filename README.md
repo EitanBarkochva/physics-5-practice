@@ -41,9 +41,22 @@ PORT=3001
 
 אם פרטי המייל לא מוגדרים, השרת ידפיס את תוכן המייל לקונסול במקום לשלוח מייל אמיתי.
 
+## העלאה ל-GitHub Pages
+
+GitHub Pages לא מריץ את קובצי הפיתוח ישירות. צריך ליצור גרסת build:
+
+```bash
+npm run build
+```
+
+לאחר מכן מעלים את תיקיית `dist` ל-GitHub Pages, או משתמשים ב-GitHub Actions לפריסה אוטומטית.
+
+אם שם ה-repository שונה מ-`physics-5-practice`, צריך לעדכן את `base` בקובץ `vite.config.js`.
+
 ## מבנה
 
 - `src/App.jsx` – מסכי האתר והלוגיקה.
 - `src/questions.js` – 60 שאלות.
 - `src/styles.css` – עיצוב RTL רספונסיבי.
 - `server.js` – Express + Nodemailer + שמירת דוחות לקובץ JSON.
+- `vite.config.js` – הגדרת Vite לפרסום ב-GitHub Pages.
