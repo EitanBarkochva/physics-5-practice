@@ -3,5 +3,8 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/physics-5-practice/"
+  base: "/physics-5-practice/",
+  build: {
+    outDir: "docs"
+  }
 });

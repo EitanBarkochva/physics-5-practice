@@ -49,7 +49,13 @@ GitHub Pages לא מריץ את קובצי הפיתוח ישירות. צריך �
 npm run build
 ```
 
-לאחר מכן מעלים את תיקיית `dist` ל-GitHub Pages, או משתמשים ב-GitHub Actions לפריסה אוטומטית.
+לאחר מכן תיווצר תיקיית `docs`. בהגדרות GitHub Pages בוחרים:
+
+```text
+Source: Deploy from a branch
+Branch: main
+Folder: /docs
+```
 
 אם שם ה-repository שונה מ-`physics-5-practice`, צריך לעדכן את `base` בקובץ `vite.config.js`.
 
@@ -60,3 +66,4 @@ npm run build
 - `src/styles.css` – עיצוב RTL רספונסיבי.
 - `server.js` – Express + Nodemailer + שמירת דוחות לקובץ JSON.
 - `vite.config.js` – הגדרת Vite לפרסום ב-GitHub Pages.
+- `docs` – גרסת האתר המוכנה לפרסום ב-GitHub Pages.
